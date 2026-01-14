@@ -61,6 +61,28 @@ Sou **Analista de Dados** com foco em **análise preditiva** e **automação de 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
+### 🔮 [Telecom Churn Prediction - Sistema ML Production-Ready](https://github.com/matheus-felipe-soares/telecom-churn-aws)
+Sistema completo de Machine Learning para predição de churn em operadoras de telecomunicações com API REST, Docker e AWS.
+
+**Destaques:**
+
+🎯 70% Recall - Captura 7 de cada 10 clientes em risco  
+📊 84% ROC-AUC - Excelente discriminação entre classes  
+💰 ROI Positivo - $94,500/ano em economia estimada  
+🔗 API REST - FastAPI com documentação automática (Swagger)  
+🐳 Docker Compose - Containerização completa  
+☁️ AWS Ready - Deploy em SageMaker com scripts prontos  
+📈 7,043 clientes analisados com 23 features engineered  
+
+**Tech Stack:** Python Scikit-learn XGBoost FastAPI Docker AWS-S3 SageMaker Pandas SMOTE Jupyter
+
+**Principais Insights:**
+
+- Contratos **month-to-month** têm **42.7% churn** vs **2.8%** em contratos 2 anos
+- Clientes com **fiber optic** têm **41.9% churn** - maior risco
+- Falta de **serviços de segurança** correlaciona com **41.8% de churn**
+
+---
 
 ## 📊 Projetos em Destaque
 
