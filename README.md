@@ -2,10 +2,13 @@
 
 ## 🚀 Sobre mim
 
-Sou **Analista de Dados** com foco em **análise preditiva** e **automação de processos**. Formado em **Administração** com pós-graduação em **Qualidade Total**, trabalho desde 2023 com análise de dados no **segmento de turismo**, transformando dados complexos em insights estratégicos e soluções automatizadas.
+Sou Engenheiro de Dados com foco em construção de pipelines, automação de processos e suporte a análises avançadas e modelos preditivos. 
+Formado em Administração com pós-graduação em Qualidade Total e atualmente cursando Banco de Dados, atuo desde 2023 no segmento de turismo, apoiando times de dados e negócio na transformação de dados brutos em ativos confiáveis para tomada de decisão.
+
+Tenho experiência prática no desenvolvimento e manutenção de pipelines de dados em Python e SQL, integração de múltiplas fontes, armazenamento em bancos relacionais e apoio a ambientes em cloud (AWS e Azure), além da criação de camadas analíticas que alimentam dashboards, relatórios executivos e modelos de machine learning.
 
 📍 **Campinas, SP**  
-💼 **Analista de Dados** | Turismo  
+💼 **Engenheiro de Dados** | Turismo  
 🎓 **Administração** + Pós em **Qualidade Total (Dados)**
 
 🎯 Minhas especialidades:
